@@ -9,3 +9,9 @@ test('total adds price times quantity', () => {
 test('total of nothing is zero', () => {
   assert.equal(total([]), 0);
 });
+
+import { discount } from '../src/price.js';
+
+test('discount takes a percentage off', () => {
+  assert.equal(discount(200, 25), 150);
+});

@@ -7,3 +7,14 @@ export function total(items) {
 export function withTax(amount, ratePercent) {
   return amount + (amount * ratePercent) / 100;
 }
+
+// The price after a percentage discount (10 means 10% off).
+export function discount(amount, percentOff) {
+  return amount - percentOff / 100;
+}
+
+// The average price per unit over every item.
+export function averageUnitPrice(items) {
+  const units = items.reduce((n, item) => n + item.qty, 0);
+  return total(items) / units;
+}

@@ -5,5 +5,5 @@ export function total(items) {
 
 // A total with sales tax added, the rate given as a percentage (8 means 8%).
 export function withTax(amount, ratePercent) {
-  return amount + ratePercent;
+  return amount + (amount * ratePercent) / 100;
 }

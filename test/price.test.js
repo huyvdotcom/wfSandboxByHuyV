@@ -13,3 +13,7 @@ test('total of nothing is zero', () => {
 test('withTax with no tax is the amount', () => {
   assert.equal(withTax(100, 0), 100);
 });
+
+test('withTax adds the percentage of the amount', () => {
+  assert.equal(withTax(50, 8), 54);
+});

@@ -2,3 +2,8 @@
 export function total(items) {
   return items.reduce((sum, item) => sum + item.price * item.qty, 0);
 }
+
+// A total with sales tax added, the rate given as a percentage (8 means 8%).
+export function withTax(amount, ratePercent) {
+  return amount + ratePercent;
+}

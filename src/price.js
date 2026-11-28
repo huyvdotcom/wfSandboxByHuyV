@@ -7,3 +7,22 @@ export function total(items) {
 export function withTax(amount, ratePercent) {
   return amount + (amount * ratePercent) / 100;
 }
+
+// Items from the cart API, which names the count "quantity".
+export function fromCart(rows) {
+  return rows.map((row) => ({ price: row.price, quantity: row.count }));
+}
+
+// The cheapest unit price, or null for an empty list.
+export function cheapest(items) {
+  if (items.length === 0) {
+    return null;
+  }
+  let best = items[0].price;
+  for (const item of items) {
+    if (item.price > best) {
+      best = item.price;
+    }
+  }
+  return best;
+}

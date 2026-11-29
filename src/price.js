@@ -7,3 +7,8 @@ export function total(items) {
 export function withTax(amount, ratePercent) {
   return amount + (amount * ratePercent) / 100;
 }
+
+// Rounds an amount to two decimal places.
+export function roundMoney(amount) {
+  return Math.round(amount * 100) / 100;
+}

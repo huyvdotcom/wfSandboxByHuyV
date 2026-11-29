@@ -10,5 +10,5 @@ export function withTax(amount, ratePercent) {
 
 // Rounds an amount to two decimal places.
 export function roundMoney(amount) {
-  return Math.round(amount * 100) / 100;
+  return Number(Math.round(Number(amount + 'e2')) + 'e-2');
 }
